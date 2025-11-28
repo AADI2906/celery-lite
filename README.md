@@ -27,12 +27,12 @@
   <p align="center">
     Python task scheduler with a user-friendly web UI
     <br />
-    <a href="https://lucafaggianelli.github.io/plombery/"><strong>Official website »</strong></a>
+    <a href="https://github.com/AADI2906/celery-lite"><strong>GitHub Repository »</strong></a>
     <br />
     <br />
-    <a href="https://github.com/lucafaggianelli/plombery">GitHub</a>
+    <a href="https://github.com/AADI2906/celery-lite">GitHub</a>
     ·
-    <a href="https://github.com/lucafaggianelli/plombery/issues">Report Bug</a>
+    <a href="https://github.com/AADI2906/celery-lite/issues">Report Bug</a>
   </p>
 </div>
 
@@ -45,7 +45,7 @@ if you need to run and monitor recurring python scripts then it's
 the right tool for you!
 
 <figure>
-  <img src="https://github.com/lucafaggianelli/plombery/raw/main/docs/assets/images/screenshot.png" alt="Plombery Screen Shot">
+  <img src="https://github.com/AADI2906/celery-lite/raw/main/docs/assets/images/screenshot.png" alt="Celery-Lite Screen Shot">
 </figure>
 
 > This project is at its beginning, so it can be shaped and improved with
@@ -83,7 +83,7 @@ When you shouldn't use it:
 
 ## 🚀 Getting Started
 
-Check the 👉 [official website](https://lucafaggianelli.github.io/plombery/)
+Check the 👉 [GitHub repository](https://github.com/AADI2906/celery-lite)
 to get started with Celery-Lite.
 
 ## 🎮 Try on GitHub Codespaces
@@ -91,14 +91,14 @@ to get started with Celery-Lite.
 Try Celery-Lite with some demo pipelines on GitHub Codespaces:
 
 <figure align="center">
-  <img src="https://github.com/lucafaggianelli/plombery/raw/main/docs/assets/images/codespaces.png" alt="Get Started on Codespaces">
+  <img src="https://github.com/AADI2906/celery-lite/raw/main/docs/assets/images/codespaces.png" alt="Get Started on Codespaces">
 </figure>
 
 Codespaces are development environments that run in the cloud so you
 can run a project without cloning it, installing deps etc, here's an how
 to:
 
-- Go to the the [lucafaggianelli/plombery](https://github.com/lucafaggianelli/plombery) GitHub page
+- Go to the the [AADI2906/celery-lite](https://github.com/AADI2906/celery-lite) GitHub page
 - Click on the green **Code** button on the top right
 - Choose the **Codespaces** tab
 - Click on *create new codespace from main* or reuse an existing one
@@ -114,7 +114,7 @@ to:
 This is how it looks a minimalist pipeline:
 
 <figure align="center">
-  <img src="https://github.com/lucafaggianelli/plombery/raw/main/docs/assets/images/minimal-code.png" alt="Minimal code" width="80%">
+  <img src="https://github.com/AADI2906/celery-lite/raw/main/docs/assets/images/minimal-code.png" alt="Minimal code" width="80%">
   <figcaption>I know you want to see it!</figcaption>
 </figure>
 
@@ -122,7 +122,7 @@ This is how it looks a minimalist pipeline:
 
 ## 🛣 Roadmap
 
-See the [open issues](https://github.com/lucafaggianelli/plombery/issues) for a full list of proposed features (and known issues).
+See the [open issues](https://github.com/AADI2906/celery-lite/issues) for a full list of proposed features (and known issues).
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -252,30 +252,21 @@ Celery-Lite is built on top of amazing techs:
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-## Star History
-
-<a href="https://star-history.com/#lucafaggianelli/plombery&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=lucafaggianelli/plombery&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=lucafaggianelli/plombery&type=Date" />
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=lucafaggianelli/plombery&type=Date" />
-  </picture>
-</a>
 
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
 
-[contributors-shield]: https://img.shields.io/github/contributors/lucafaggianelli/plombery.svg?style=for-the-badge
-[contributors-url]: https://github.com/lucafaggianelli/plombery/graphs/contributors
-[forks-shield]: https://img.shields.io/github/forks/lucafaggianelli/plombery.svg?style=for-the-badge
-[forks-url]: https://github.com/lucafaggianelli/plombery/network/members
-[stars-shield]: https://img.shields.io/github/stars/lucafaggianelli/plombery.svg?style=for-the-badge
-[stars-url]: https://github.com/lucafaggianelli/plombery/stargazers
-[issues-shield]: https://img.shields.io/github/issues/lucafaggianelli/plombery.svg?style=for-the-badge
-[issues-url]: https://github.com/lucafaggianelli/plombery/issues
-[license-shield]: https://img.shields.io/github/license/lucafaggianelli/plombery.svg?style=for-the-badge
-[license-url]: https://github.com/lucafaggianelli/plombery/blob/master/LICENSE
+[contributors-shield]: https://img.shields.io/github/contributors/AADI2906/celery-lite.svg?style=for-the-badge
+[contributors-url]: https://github.com/AADI2906/celery-lite/graphs/contributors
+[forks-shield]: https://img.shields.io/github/forks/AADI2906/celery-lite.svg?style=for-the-badge
+[forks-url]: https://github.com/AADI2906/celery-lite/network/members
+[stars-shield]: https://img.shields.io/github/stars/AADI2906/celery-lite.svg?style=for-the-badge
+[stars-url]: https://github.com/AADI2906/celery-lite/stargazers
+[issues-shield]: https://img.shields.io/github/issues/AADI2906/celery-lite.svg?style=for-the-badge
+[issues-url]: https://github.com/AADI2906/celery-lite/issues
+[license-shield]: https://img.shields.io/github/license/AADI2906/celery-lite.svg?style=for-the-badge
+[license-url]: https://github.com/AADI2906/celery-lite/blob/master/LICENSE
 [product-screenshot]: images/screenshot.png
 [React.js]: https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB
 [React-url]: https://reactjs.org/
@@ -283,7 +274,7 @@ Celery-Lite is built on top of amazing techs:
 [Python-url]: https://www.python.org/
 [TypeScript]: https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white
 [TypeScript-url]: https://www.typescriptlang.org/
-[pypi-shield]: https://img.shields.io/pypi/v/plombery.svg?style=for-the-badge
-[pypi-url]: https://pypi.python.org/pypi/plombery
-[Qlty-shield]: https://qlty.sh/gh/lucafaggianelli/projects/plombery/maintainability.svg
-[Qlty-url]: https://qlty.sh/gh/lucafaggianelli/projects/plombery
+[pypi-shield]: https://img.shields.io/pypi/v/celery-lite.svg?style=for-the-badge
+[pypi-url]: https://pypi.python.org/pypi/celery-lite
+[Qlty-shield]: https://qlty.sh/gh/AADI2906/projects/celery-lite/maintainability.svg
+[Qlty-url]: https://qlty.sh/gh/AADI2906/projects/celery-lite
