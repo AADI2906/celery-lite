@@ -3,10 +3,10 @@ import socket
 from datetime import datetime
 
 from apscheduler.triggers.interval import IntervalTrigger
-from plombery import register_pipeline
-from plombery.logger import get_logger
-from plombery.pipeline import task
-from plombery.pipeline.trigger import Trigger
+from celery_lite import register_pipeline
+from celery_lite.logger import get_logger
+from celery_lite.pipeline import task
+from celery_lite.pipeline.trigger import Trigger
 from pydantic import BaseModel, Field
 
 

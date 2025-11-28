@@ -22,7 +22,7 @@
 <!-- PROJECT LOGO -->
 <br />
 <div align="center">
-<h3 align="center">Plombery</h3>
+<h3 align="center">Celery-Lite</h3>
 
   <p align="center">
     Python task scheduler with a user-friendly web UI
@@ -40,7 +40,7 @@
 
 ## About The Project
 
-Plombery is a simple task scheduler for Python with a web UI and a REST API,
+Celery-Lite is a simple task scheduler for Python with a web UI and a REST API,
 if you need to run and monitor recurring python scripts then it's
 the right tool for you!
 
@@ -84,11 +84,11 @@ When you shouldn't use it:
 ## 🚀 Getting Started
 
 Check the 👉 [official website](https://lucafaggianelli.github.io/plombery/)
-to get started with Plombery.
+to get started with Celery-Lite.
 
 ## 🎮 Try on GitHub Codespaces
 
-Try Plombery with some demo pipelines on GitHub Codespaces:
+Try Celery-Lite with some demo pipelines on GitHub Codespaces:
 
 <figure align="center">
   <img src="https://github.com/lucafaggianelli/plombery/raw/main/docs/assets/images/codespaces.png" alt="Get Started on Codespaces">
@@ -105,7 +105,7 @@ to:
 - A new page will open at `github.dev`, wait for the environment build
 - Once your codespace is ready you'll see an interface similar to VSCode
 - Some commands will be run in the terminal to build the frontend etc., wait for their completion
-- If everything went well, Plombery home page will be open in a new browser tab
+- If everything went well, Celery-Lite home page will be open in a new browser tab
 - Changes in the Python code will be immediately reflected in the web page, like if you were developing
   on your laptop
 
@@ -232,7 +232,7 @@ Distributed under the MIT License. See `LICENSE.txt` for more information.
 
 ## Contact
 
-Project Link: [https://github.com/lucafaggianelli/plombery](https://github.com/lucafaggianelli/plombery)
+Project Link: [https://github.com/AADI2906/celery-lite](https://github.com/AADI2906/celery-lite)
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -240,7 +240,7 @@ Project Link: [https://github.com/lucafaggianelli/plombery](https://github.com/l
 
 ## Acknowledgments
 
-Plombery is built on top of amazing techs:
+Celery-Lite is built on top of amazing techs:
 
 - [FastAPI](https://fastapi.tiangolo.com/)
 - [Pydantic](https://docs.pydantic.dev/)

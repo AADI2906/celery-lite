@@ -35,10 +35,10 @@ const LoginPage: React.FC = () => {
 
       <Card className="w-auto">
         <div className="size-16 mx-auto mb-4 bg-tremor-brand-muted dark:bg-transparent rounded-full p-3">
-          <img src="/logo.svg" alt="Plombery logo" />
+          <img src="/logo.svg" alt="Celery-Lite logo" />
         </div>
 
-        <Title className="mb-12 text-center">Welcome to Plombery</Title>
+        <Title className="mb-12 text-center">Welcome to Celery-Lite</Title>
 
         {providersQuery.data?.map((provider) => {
           const Icon = ICONS[provider.id]

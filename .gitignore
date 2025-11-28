@@ -160,8 +160,8 @@ cython_debug/
 #.idea/
 
 node_modules
-/src/plombery/static/*
-!/src/plombery/static/.gitkeep
+/src/celery_lite/static/*
+!/src/celery_lite/static/.gitkeep
 
 .DS_Store
 *.db

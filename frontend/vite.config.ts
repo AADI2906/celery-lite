@@ -11,6 +11,6 @@ export default defineConfig({
   },
   plugins: [react()],
   build: {
-    outDir: path.resolve('..', 'src', 'plombery', 'static'),
+    outDir: path.resolve('..', 'src', 'celery_lite', 'static'),
   },
 })

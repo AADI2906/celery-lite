@@ -5,11 +5,11 @@ from pathlib import Path
 
 import pytest
 
-from plombery import _Plombery
-from plombery.config import settings
-from plombery.config.model import AuthSettings
-from plombery.api import app as fastapi_app
-from plombery.api.authentication import _needs_auth
+from celery_lite import _CeleryLite
+from celery_lite.config import settings
+from celery_lite.config.model import AuthSettings
+from celery_lite.api import app as fastapi_app
+from celery_lite.api.authentication import _needs_auth
 
 
 def _bypass_auth():
@@ -21,8 +21,8 @@ def _bypass_auth():
 
 @pytest.fixture
 def app():
-    plombery_app = _Plombery()
-    yield plombery_app
+    celery_lite_app = _CeleryLite()
+    yield celery_lite_app
 
 
 @pytest.fixture

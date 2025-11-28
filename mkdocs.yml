@@ -1,8 +1,8 @@
-site_name: Plombery
-site_url: https://lucafaggianelli.github.io/plombery
-copyright: Copyright &copy; 2023 - 2025 Luca Faggianelli
+site_name: Celery-Lite
+site_url: https://AADI2906.github.io/celery-lite
+copyright: Copyright &copy; 2023 - 2025 Aditya Gupta
 
-repo_url: https://github.com/lucafaggianelli/plombery
+repo_url: https://github.com/AADI2906/celery-lite
 edit_uri: edit/main/docs/
 
 extra_css:
@@ -10,8 +10,8 @@ extra_css:
 
 theme:
   name: material
-  logo: /plombery/assets/images/logo.svg
-  favicon: /plombery/assets/images/logo.svg
+  logo: /celery-lite/assets/images/logo.svg
+  favicon: /celery-lite/assets/images/logo.svg
 
   palette:
     # Palette toggle for light mode

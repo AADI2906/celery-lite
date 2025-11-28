@@ -1,4 +1,4 @@
-from plombery import task, Pipeline, get_logger
+from celery_lite import task, Pipeline, get_logger
 
 
 @task

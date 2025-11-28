@@ -2,7 +2,7 @@ import time
 
 from pydantic import BaseModel
 
-from plombery import register_pipeline, task, get_logger
+from celery_lite import register_pipeline, task, get_logger
 
 
 class InputParams(BaseModel):

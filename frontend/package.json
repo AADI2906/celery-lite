@@ -1,16 +1,16 @@
 {
-  "name": "plombery",
+  "name": "celery-lite",
   "version": "0.5.1",
   "description": "",
   "license": "MIT",
   "author": {
-    "name": "Luca Faggianelli",
-    "email": "luca@velvetlab.tech",
-    "url": "https://lucafaggianelli.github.io/plombery/"
+    "name": "Aditya Gupta",
+    "email": "oaditya098@gmail.com",
+    "url": "https://github.com/AADI2906/celery-lite"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/lucafaggianelli/plombery"
+    "url": "https://github.com/AADI2906/celery-lite"
   },
   "type": "module",
   "packageManager": "pnpm@10.19.0",

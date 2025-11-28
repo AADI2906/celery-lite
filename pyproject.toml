@@ -1,8 +1,10 @@
 [project]
-name = "plombery"
-authors = [{ name = "Luca Faggianelli", email = "luca@velvetlab.tech" }]
+name = "celery-lite"
+authors = [{ name = "Aditya Gupta", email = "oaditya098@gmail.com" }]
 description = "Python task scheduler with a user-friendly web UI"
 readme = { file = "README.md", content-type = "text/markdown" }
+homepage = "https://github.com/AADI2906/celery-lite"
+repository = "https://github.com/AADI2906/celery-lite"
 requires-python = ">=3.9,<3.14"
 keywords = [
   "pipeline",
@@ -44,7 +46,7 @@ dev = [
 docs = ["mkdocs-material>=9.1,<9.7"]
 
 [tool.setuptools.dynamic]
-version = { attr = "plombery._version.__version__" }
+version = { attr = "celery_lite._version.__version__" }
 
 [tool.setuptools.packages.find]
 where = ["src"]

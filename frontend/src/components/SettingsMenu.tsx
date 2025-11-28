@@ -27,7 +27,7 @@ const THEME_MODES: Record<number, 'light' | 'dark'> = {
   [THEME_MODE_LIGHT]: 'light',
   [THEME_MODE_DARK]: 'dark',
 }
-const THEME_LOCAL_STORAGE_KEY = 'plomberyTheme'
+const THEME_LOCAL_STORAGE_KEY = 'celeryLiteTheme'
 
 const ThemeSwitch: React.FC = () => {
   const initialMode =
@@ -123,13 +123,13 @@ const SettingsMenu: React.FC<Props> = () => {
           <List>
             <a
               className="flex items-center px-6 py-2 hover:bg-tremor-brand-faint hover:dark:bg-dark-tremor-brand-faint transition-colors no-underline"
-              href="https://lucafaggianelli.github.io/plombery/"
+              href="https://github.com/AADI2906/celery-lite"
               target="_blank"
               rel="noopener noreferrer"
             >
               <Icon icon={BookOpenIcon} color="slate" className="mr-3" />
               <Text className="flex-grow no-underline border-0">
-                Plombery docs
+                Celery-Lite docs
               </Text>
               <Icon icon={ArrowTopRightOnSquareIcon} color="slate" />
             </a>
@@ -153,7 +153,7 @@ const SettingsMenu: React.FC<Props> = () => {
 
             <a
               className="flex items-center px-6 py-2 hover:bg-tremor-brand-faint hover:dark:bg-dark-tremor-brand-faint transition-colors no-underline"
-              href="https://github.com/lucafaggianelli/plombery"
+              href="https://github.com/AADI2906/celery-lite"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -168,7 +168,7 @@ const SettingsMenu: React.FC<Props> = () => {
           </div>
 
           <div className="px-6 pb-3 text-center text-tremor-content-subtle dark:text-dark-tremor-content-subtle text-sm">
-            Plombery v{version}{' '}
+            Celery-Lite v{version}{' '}
             {isNewerRelease && (
               <span className="text-xs text-amber-600">
                 (v{ghLatestRelease.data?.tag_name} available)

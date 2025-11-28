@@ -22,7 +22,7 @@ interface Error422 extends BaseError {
 
 type AllErrors = Error422
 
-class PlomberyHttpError extends Error implements BaseError {
+class CeleryLiteHttpError extends Error implements BaseError {
   data: any
   status: number
 
@@ -68,7 +68,7 @@ const post = async <ResponseType = any>(
   } catch (e) {
     const error = e as HTTPError
 
-    throw new PlomberyHttpError(
+    throw new CeleryLiteHttpError(
       error.message,
       error.response.status,
       await error.response.json()
@@ -253,7 +253,7 @@ export const runPipeline = (
   triggerId?: string
 ): UseMutationOptions<
   PipelineRun,
-  PlomberyHttpError,
+  CeleryLiteHttpError,
   Record<string, any> | void
 > => ({
   async mutationFn(params) {
@@ -275,7 +275,7 @@ export const getLatestRelease = (): UseQueryOptions<{
   queryFn: async () => {
     return await ky
       .get(
-        'https://api.github.com/repos/lucafaggianelli/plombery/releases/latest'
+        'https://api.github.com/repos/AADI2906/celery-lite/releases/latest'
       )
       .json<{ tag_name: string; prerelease: boolean }>()
   },

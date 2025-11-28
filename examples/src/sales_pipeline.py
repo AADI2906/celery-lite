@@ -9,7 +9,7 @@ import numpy as np
 import pandas as pd
 from pydantic import BaseModel, Field
 
-from plombery import register_pipeline, task, Trigger, get_logger
+from celery_lite import register_pipeline, task, Trigger, get_logger
 
 
 class StoreLocations(enum.Enum):
@@ -19,7 +19,7 @@ class StoreLocations(enum.Enum):
 
 
 class InputParams(BaseModel):
-    """Showcase all the available input types in Plombery"""
+    """Showcase all the available input types in Celery-Lite"""
 
     pick_a_number: int
     iterations: int = Field(ge=0, le=10, default=5, description="How many times?")
